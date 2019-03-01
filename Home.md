@@ -1,4 +1,4 @@
-GET /autos/marcas/
+`GET /autos/marcas/
 	Response:
 		codigoMarca
 		descripcionMarca
@@ -51,3 +51,4 @@ POST /personas/clientes/
 
 
 
+`
